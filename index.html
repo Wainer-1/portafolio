@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VINTRA · Portafolio de estrategia de contenido y UX writing</title>
+<meta name="description" content="Portafolio del taller final: estrategia de contenido, content model, guía de estilo, auditoría WCAG 2.2 y gobernanza para VINTRA, recolección de residuos en Buenaventura.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16251e;--muted:#43564c;--bg:#f4f7f5;--card:#fff;--brand:#1f5a46;--brand-dark:#143d2f;--line:#647d70;--soft:#dfe9e3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--bg)}
+a{color:var(--brand);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid #0a4fb3;outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-dark);color:#fff;padding:.75rem 1rem}
+.skip:focus{left:0;z-index:10}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header.site{background:var(--brand-dark);color:#fff}
+header.site .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding-top:.9rem;padding-bottom:.9rem}
+header.site strong{font-size:1.2rem;letter-spacing:.04em}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem 1.1rem}
+nav a{color:#fff;display:inline-block;padding:.4rem 0}
+.hero{background:var(--brand);color:#fff;padding:4rem 0 3.5rem}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 1rem;max-width:20ch}
+.hero p{max-width:42rem;margin:0 0 1.5rem;font-size:1.15rem}
+.btn{display:inline-block;background:#fff;color:var(--brand-dark);font-weight:700;padding:.75rem 1.25rem;border-radius:.4rem;text-decoration:none;min-height:44px}
+.btn:hover{background:var(--soft)}
+section{padding:3rem 0;border-bottom:1px solid var(--soft)}
+h2{font-size:1.7rem;margin:0 0 .75rem;line-height:1.2}
+h3{font-size:1.2rem;margin:0 0 .4rem}
+.lead{max-width:44rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem;margin-top:1.5rem}
+.card{background:var(--card);border:2px solid var(--line);border-radius:.5rem;padding:1.25rem}
+.card p{margin:.25rem 0 .75rem}
+.tag{display:inline-block;background:var(--soft);color:var(--brand-dark);font-size:.9rem;padding:.1rem .6rem;border-radius:1rem;margin-bottom:.5rem}
+.tbl{overflow-x:auto;margin-top:1.25rem}
+table{border-collapse:collapse;width:100%;min-width:34rem;background:var(--card)}
+caption{text-align:left;font-weight:700;padding:.5rem 0}
+th,td{border:1px solid var(--line);padding:.55rem .75rem;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+ul.plain{padding-left:1.2rem}
+.quote{border-left:5px solid var(--brand);background:var(--card);padding:.9rem 1.2rem;margin:1rem 0;border-radius:0 .4rem .4rem 0}
+footer{background:var(--brand-dark);color:#fff;padding:2rem 0}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site">
+  <div class="wrap">
+    <strong>VINTRA</strong>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#proyecto">Proyecto</a></li>
+        <li><a href="#estrategia">Estrategia</a></li>
+        <li><a href="#modelo">Modelo</a></li>
+        <li><a href="#prototipo">Prototipo</a></li>
+        <li><a href="#guia">Guía y voz</a></li>
+        <li><a href="#accesibilidad">Accesibilidad</a></li>
+        <li><a href="#gobernanza">Gobernanza</a></li>
+        <li><a href="#descargas">Descargas</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Contenido claro para saber cuándo pasa el aseo en Buenaventura</h1>
+      <p>Portafolio del taller final de estrategia de contenido y UX writing. Reúne la estrategia, el modelo de contenido, el prototipo conversacional, la guía de estilo, la auditoría WCAG 2.2 y el plan de gobernanza de VINTRA.</p>
+      <a class="btn" href="#descargas">Ver los documentos</a>
+    </div>
+  </div>
+
+  <section id="proyecto">
+    <div class="wrap">
+      <h2>El proyecto</h2>
+      <p class="lead">VINTRA es un sistema de gestión y consulta para la recolección de residuos sólidos en Buenaventura. Tiene paneles internos (administración, jefatura de operaciones y conducción) y una experiencia móvil ciudadana.</p>
+      <div class="quote"><strong>Misión de contenido:</strong> dar a cada ciudadano información clara y oportuna para saber cuándo pasa la recolección por su sector, qué hacer ante novedades o fallos de red y qué funciones están activas o en demostración, sin confusiones ni falsas expectativas.</div>
+      <div class="grid">
+        <div class="card"><h3>Público</h3><p>Residentes que consultan el horario de su barrio, incluidas personas con poca experiencia digital o conectividad limitada, y perfiles internos de operación.</p></div>
+        <div class="card"><h3>Tarea principal</h3><p>Identificar el barrio, consultar el horario y entender si el dato es programado, estimado, ilustrativo o pendiente.</p></div>
+        <div class="card"><h3>Reto</h3><p>No prometer tiempo real, alertas ni reportes que el sistema todavía no confirma.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="estrategia">
+    <div class="wrap">
+      <h2>Estrategia y sistemas de contenido</h2>
+      <p class="lead">La estrategia define qué se comunica, en qué orden y con qué grado de certeza.</p>
+      <ul class="plain">
+        <li><strong>Jerarquía móvil:</strong> primero sector, día y franja horaria; después estado del servicio y novedades; luego acciones relacionadas.</li>
+        <li><strong>Estados y transparencia:</strong> se distingue entre horario confirmado, estimado, sin cobertura, sin datos, error de conexión y demostración.</li>
+        <li><strong>Redacción:</strong> español claro, frases breves y una acción principal por pantalla.</li>
+        <li><strong>Validación:</strong> pruebas en teléfonos de distintos tamaños, con registro de tiempo, éxito de la tarea y búsquedas sin resultado.</li>
+      </ul>
+      <p><a href="docs/estrategia-y-sistemas-de-contenido.pdf">Leer la estrategia de contenido (PDF)</a></p>
+    </div>
+  </section>
+
+  <section id="modelo">
+    <div class="wrap">
+      <h2>Content model y patrones</h2>
+      <p class="lead">Cuatro entidades principales y cinco vocabularios controlados evitan nombres distintos para un mismo concepto.</p>
+      <div class="tbl" tabindex="0" role="region" aria-label="Tabla de entidades del content model">
+        <table>
+          <caption>Entidades del content model</caption>
+          <thead><tr><th scope="col">Entidad</th><th scope="col">Campos clave</th><th scope="col">Se relaciona con</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ruta de recolección</th><td>Código (Ruta A-01), días, franja, llegada estimada, estado, indicador de demostración</td><td>Sectores y alertas</td></tr>
+            <tr><th scope="row">Sector / Barrio</th><td>Nombre, disponibilidad de información, referencia de mapa</td><td>Rutas, perfil y reportes</td></tr>
+            <tr><th scope="row">Reporte ciudadano</th><td>Identificador (BVD-024), tipo, ubicación, descripción, foto opcional, estado, consentimiento</td><td>Sector, ruta y perfil</td></tr>
+            <tr><th scope="row">Alerta / Preferencia</th><td>Tipo, anticipación, estado activo o inactivo</td><td>Ruta, sector y perfil</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 style="margin-top:1.5rem">Patrones de contenido</h3>
+      <p>Tarjeta de estado de ruta, buscador de barrio, estado vacío, estado sin conexión, formulario guiado de reporte, confirmación y seguimiento, configuración de alertas, aviso de privacidad y demo, y perfil con accesos rápidos.</p>
+      <p><a href="docs/modelado-y-patrones.pdf">Ver content model y tabla de patrones (PDF)</a></p>
+    </div>
+  </section>
+
+  <section id="prototipo">
+    <div class="wrap">
+      <h2>Prototipo de contenido</h2>
+      <p class="lead">Flujo conversacional con microcopy para cuatro tareas: consultar horario, configurar alertas, revisar el mapa y hacer un reporte.</p>
+      <div class="grid">
+        <div class="card"><span class="tag">Consultar horario</span><p>«Bellavista · Sector A (Ruta A-01): Lun, Mié y Vie, 8:00 p. m. – 10:00 p. m. Hoy lleva 30 min de retraso.»</p></div>
+        <div class="card"><span class="tag">Sin conexión</span><p>«Sin conexión. Revisa tu horario guardado (Bellavista · 8:00 p. m. – 10:00 p. m.).»</p></div>
+        <div class="card"><span class="tag">Reporte</span><p>«¡Gracias! Reporte de ejemplo BVD-024 registrado. La revisión es posterior y no confirma hora de visita.»</p></div>
+      </div>
+      <p><a href="docs/guia-de-estilo.pdf">Ver el prototipo completo dentro de la guía de estilo (PDF)</a></p>
+    </div>
+  </section>
+
+  <section id="guia">
+    <div class="wrap">
+      <h2>Guía de estilo, voz y tono</h2>
+      <p class="lead">La voz es constante; el tono cambia según el momento de la persona y el nivel de incertidumbre.</p>
+      <div class="grid">
+        <div class="card"><h3>Operativa y directa</h3><p>Prioriza la claridad y la acción inmediata, sin rodeos burocráticos.</p></div>
+        <div class="card"><h3>Territorial y contextual</h3><p>Usa los nombres de Buenaventura y los términos de la operación, sin jerga informática.</p></div>
+        <div class="card"><h3>Transparente y resolutiva</h3><p>Dice qué está operativo, qué es simulación y qué sigue.</p></div>
+      </div>
+      <h3 style="margin-top:1.5rem">Reglas que se aplican en todo el producto</h3>
+      <ul class="plain">
+        <li>Glosario fijo: macrorruta, microrruta, cuadrilla, turno.</li>
+        <li>Botones con verbo específico («Consultar horario»), nunca «Enviar» o «Aceptar» solos.</li>
+        <li>Los errores dicen qué pasó y qué hacer, sin culpar ni mostrar rutas de API.</li>
+        <li>Sin exclamaciones en alertas, estados vacíos ni errores.</li>
+      </ul>
+      <p><a href="docs/guia-de-estilo.pdf">Leer la guía de estilo (PDF)</a> · <a href="docs/voz-y-tono.pdf">Leer el voice &amp; tone chart (PDF)</a></p>
+    </div>
+  </section>
+
+  <section id="accesibilidad">
+    <div class="wrap">
+      <h2>Auditoría de accesibilidad WCAG 2.2</h2>
+      <p class="lead">Auditoría preliminar sobre 20 criterios de nivel A y AA. No es una certificación oficial.</p>
+      <div class="grid">
+        <div class="card"><h3>3 favorables</h3><p>15 %: contraste de texto, navegación coherente e identificación coherente.</p></div>
+        <div class="card"><h3>4 mejorables</h3><p>20 %: uso del color, contraste no textual, encabezados y etiquetas.</p></div>
+        <div class="card"><h3>13 pendientes</h3><p>65 %: requieren validación técnica con teclado y lectores de pantalla.</p></div>
+      </div>
+      <p>Hallazgo destacado: los bordes de campos con color #B9C9C0 tienen bajo contraste sobre fondo claro. Se propone cambiarlos a #647D70.</p>
+      <p><a href="docs/auditoria-accesibilidad-wcag.pdf">Leer la auditoría completa (PDF)</a></p>
+    </div>
+  </section>
+
+  <section id="gobernanza">
+    <div class="wrap">
+      <h2>Gobernanza y tablero de métricas</h2>
+      <p class="lead">Define quién es dueño de cada contenido, cómo se aprueba un cambio y cómo se mide si funciona.</p>
+      <ul class="plain">
+        <li><strong>Proceso de cambios:</strong> propuesta, revisión, validación, aprobación, publicación y verificación.</li>
+        <li><strong>Versionado:</strong> cada cambio registra versión, fecha, autor, descripción y aprobador.</li>
+        <li><strong>Contenido desactualizado:</strong> se decide entre mantener, actualizar, eliminar o crear.</li>
+      </ul>
+      <div class="tbl" tabindex="0" role="region" aria-label="Tabla de métricas principales">
+        <table>
+          <caption>Métricas principales y metas propuestas</caption>
+          <thead><tr><th scope="col">Indicador</th><th scope="col">Meta</th><th scope="col">Frecuencia</th></tr></thead>
+          <tbody>
+            <tr><td>Claridad percibida (escala 1 a 5)</td><td>≥ 4,0</td><td>Mensual</td></tr>
+            <tr><td>Éxito al consultar un horario sin ayuda</td><td>≥ 90 %</td><td>Por prueba</td></tr>
+            <tr><td>Tiempo para consultar un horario</td><td>≤ 30 s</td><td>Por prueba</td></tr>
+            <tr><td>Reportes con estado actualizado</td><td>≥ 95 %</td><td>Semanal</td></tr>
+            <tr><td>Pantallas que cumplen WCAG 2.2 AA</td><td>100 %</td><td>Trimestral</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a href="docs/plan-de-gobernanza-y-tablero-de-metricas.pdf">Leer el plan de gobernanza (PDF)</a></p>
+    </div>
+  </section>
+
+  <section id="descargas">
+    <div class="wrap">
+      <h2>Descargas</h2>
+      <ul class="plain">
+        <li><a href="docs/informe-tecnico.pdf">Informe técnico (PDF, estructura IMRyD)</a></li>
+        <li><a href="docs/presentacion.pdf">Diapositivas de la presentación (PDF)</a></li>
+        <li><a href="docs/estrategia-y-sistemas-de-contenido.pdf">Estrategia y sistemas de contenido (PDF)</a></li>
+        <li><a href="docs/modelado-y-patrones.pdf">Modelado y patrones (PDF)</a></li>
+        <li><a href="docs/guia-de-estilo.pdf">Guía de estilo y prototipo de contenido (PDF)</a></li>
+        <li><a href="docs/voz-y-tono.pdf">Voice &amp; tone chart (PDF)</a></li>
+        <li><a href="docs/auditoria-accesibilidad-wcag.pdf">Auditoría de accesibilidad WCAG 2.2 (PDF)</a></li>
+        <li><a href="docs/plan-de-gobernanza-y-tablero-de-metricas.pdf">Plan de gobernanza y tablero de métricas (PDF)</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Equipo VINTRA</strong> · Taller final · 2026</p>
+    <p>Contacto: <a href="mailto:TU-CORREO@ejemplo.com">TU-CORREO@ejemplo.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
